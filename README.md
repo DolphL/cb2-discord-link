@@ -54,7 +54,7 @@ server/                     game server side
 
 ```bash
 sudo useradd -r -m -d /opt/cb2-discord-link cb2bot
-sudo -u cb2bot git clone https://github.com/DolphL/cb2-discord-link.service /opt/cb2-discord-link/src
+sudo -u cb2bot git clone https://github.com/DolphL/cb2-discord-link /opt/cb2-discord-link/src
 sudo -u cb2bot cp -r /opt/cb2-discord-link/src/bot /opt/cb2-discord-link/bot
 cd /opt/cb2-discord-link/bot
 sudo -u cb2bot python3 -m venv venv
