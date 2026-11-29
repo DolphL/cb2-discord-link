@@ -1,0 +1,11 @@
+LIBRARY AngelNet.dll
+EXPORTS
+_Net_Open@8=Net_Open@8
+_Net_Pump@4=Net_Pump@4
+_Net_Send@8=Net_Send@8
+_Net_Pending@4=Net_Pending@4
+_Net_HasLine@4=Net_HasLine@4
+_Net_ReadLine@4=Net_ReadLine@4
+_Net_Error@4=Net_Error@4
+_Net_Close@4=Net_Close@4
+_Net_CloseAll@0=Net_CloseAll@0

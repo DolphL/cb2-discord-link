@@ -1,0 +1,12 @@
+# secrets and local data: never commit
+bot/config.toml
+bot/discordlink.db
+discordlink.cfg
+*.db
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
+# patch backups
+*.bak-discordlink

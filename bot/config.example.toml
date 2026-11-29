@@ -1,0 +1,15 @@
+# CB2 Discord Link bot settings. Copy to config.toml and fill in.
+
+[discord]
+token = "PASTE_BOT_TOKEN_HERE"   # Discord Developer Portal -> your app -> Bot -> Reset Token
+guild_id = 0                     # your Discord server ID; 0 = the first server the bot is in
+
+[game]
+listen = "0.0.0.0"               # "127.0.0.1" if the bot and the game server are on the same machine
+port = 7787
+secret = "CHANGE_ME_TO_A_LONG_RANDOM_STRING"   # the same value as token= in discordlink.cfg
+allow_ips = []                   # IPs the game server may connect from, e.g. ["203.0.113.10"]; empty = any
+
+[bot]
+lang = "en"                      # bot replies and log texts: "en", "ru" or "zh" (Simplified Chinese)
+timezone = "UTC"                 # time stamps in logs, e.g. "Europe/Moscow", "Asia/Shanghai"

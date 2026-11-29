@@ -1,0 +1,9 @@
+# CB2 Discord Link: game server side. Copy to Server/discordlink.cfg (next to server.cfg) and fill in.
+# host:  IP or domain of the machine where the bot runs (127.0.0.1 if it is the same machine)
+# port:  the [game] port from the bot's config.toml
+# token: the [game] secret from the bot's config.toml (any long random string, the same on both sides)
+# lang:  language of logs and in-game messages: en, ru or zh (Simplified Chinese)
+host=127.0.0.1
+port=7787
+token=CHANGE_ME_TO_A_LONG_RANDOM_STRING
+lang=en
