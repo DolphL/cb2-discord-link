@@ -33,6 +33,15 @@ server/                     游戏服务器端
   angelnet/src/             AngelNet 源代码
 ```
 
+## 下载
+
+在 [Releases](https://github.com/DolphL/cb2-discord-link/releases/latest) 下载最新版本：
+
+- `cb2-discord-link-server.zip`：游戏服务器文件，目录结构与 `Server` 文件夹一致
+- `cb2-discord-link-bot.zip`：Discord 机器人
+
+也可以用 git 克隆本仓库。
+
 ## 环境要求
 
 - 运行 **Breach** 模式（服务器 `Tools` 文件夹中自带的那个）的 CB2 专用服务器。可在 Windows 上运行，也可以在 Linux 上通过 Wine 运行。

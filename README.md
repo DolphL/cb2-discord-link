@@ -33,6 +33,15 @@ server/                     game server side
   angelnet/src/             AngelNet source code
 ```
 
+## Download
+
+Get the latest version from [Releases](https://github.com/DolphL/cb2-discord-link/releases/latest):
+
+- `cb2-discord-link-server.zip`: files for the game server, laid out like the `Server` folder
+- `cb2-discord-link-bot.zip`: the Discord bot
+
+Or clone the repository if you prefer git.
+
 ## Requirements
 
 - A CB2 dedicated server with the **Breach** gamemode (the one from the server `Tools` folder). It runs on Windows, or on Linux under Wine.

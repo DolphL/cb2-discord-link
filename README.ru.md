@@ -33,6 +33,15 @@ server/                     часть для игрового сервера
   angelnet/src/             исходники AngelNet
 ```
 
+## Скачать
+
+Последняя версия лежит в [Releases](https://github.com/DolphL/cb2-discord-link/releases/latest):
+
+- `cb2-discord-link-server.zip`: файлы для игрового сервера, разложены как в папке `Server`
+- `cb2-discord-link-bot.zip`: Discord-бот
+
+Или склонируй репозиторий, если удобнее через git.
+
 ## Что нужно
 
 - Выделенный сервер CB2 с режимом **Breach** (тот, что лежит в папке `Tools` сервера). Работает на Windows или на Linux через Wine.
